@@ -33,8 +33,8 @@ Aplicação web desenvolvida em **Flask** para a gestão e reserva de quartos nu
 ## 🛠️ Tecnologias Utilizadas
 
 * **Back-end:** Python, Flask
-* **Front-end:** HTML5, CSS3, JavaScript *(adicione Bootstrap/Tailwind se aplicável)*
-* **Base de Dados:** SQLite / PostgreSQL *(ajuste consoante a base de dados utilizada)*
+* **Front-end:** HTML5, CSS3, JavaScript 
+* **Base de Dados:** SQLite 
 
 ---
 
@@ -72,10 +72,6 @@ Aplicação web desenvolvida em **Flask** para a gestão e reserva de quartos nu
    Abra `http://127.0.0.1:5000`
 
 ---
-
-## 📁 Estrutura Recomendada para as Imagens
-
-Para que as fotografias apareçam corretamente no GitHub, crie uma pasta no seu projeto (por exemplo, `static/screenshots/` ou `docs/img/`), coloque lá os ficheiros `.png` ou `.jpg` e atualize os links na secção **Capturas de Ecrã** acima.
 
 ---
 
