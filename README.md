@@ -26,7 +26,7 @@ Aplicação web desenvolvida em **Flask** para a gestão e reserva de quartos nu
 
 | Chat e Pedidos | Pagamentos e Feedback |
 | :---: | :---: |
-| ![Chat](caminho/para/imagem_chat.png) | ![Pagamentos](caminho/para/imagem_pagamentos.png) |
+| ![Chat](caminho/para/imagem_chat.png) | ![Pagamentos] (HotelAgency-main/feed.PNG) |
 
 ---
 
